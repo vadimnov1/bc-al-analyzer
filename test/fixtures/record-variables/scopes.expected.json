@@ -1,0 +1,15 @@
+{
+  "total": 8,
+  "byCategory": { "global": 3, "local": 2, "parameter": 2, "return": 1 },
+  "byTable": { "Customer": 3, "General Ledger Setup": 1, "Item": 1, "Vendor": 1, "Sales Header": 1, "Sales Line": 1 },
+  "variables": [
+    "global Customer: Customer",
+    "global GLSetup: General Ledger Setup",
+    "global Item: Item",
+    "local Vendor: Vendor @OnRun",
+    "parameter SalesHeader: Sales Header @Post",
+    "parameter Cust: Customer @Post",
+    "local SalesLine: Sales Line @Post",
+    "return Result: Customer @GetCustomer"
+  ]
+}

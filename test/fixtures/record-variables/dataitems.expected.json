@@ -1,0 +1,16 @@
+{
+  "total": 9,
+  "byCategory": { "global": 1, "local": 1, "implicit": 2, "dataitem": 5 },
+  "byTable": { "Customer": 2, "Report Setup": 2, "Sales Line": 1, "Item": 1, "Company Information": 1, "Cust. Ledger Entry": 1, "Vendor": 1 },
+  "variables": [
+    "implicit Rec: Report Setup",
+    "implicit xRec: Report Setup",
+    "dataitem Cust: Customer",
+    "dataitem TempLine: Sales Line [temporary]",
+    "global Setup: Company Information",
+    "local Item: Item @OnAfterGetRecord",
+    "dataitem QCust: Customer",
+    "dataitem Entry: Cust. Ledger Entry",
+    "dataitem ExtVendor: Vendor"
+  ]
+}

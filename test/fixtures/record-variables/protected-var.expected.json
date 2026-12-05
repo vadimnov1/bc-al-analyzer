@@ -1,0 +1,6 @@
+{
+  "total": 2,
+  "byCategory": { "global": 1, "parameter": 1 },
+  "byTable": { "Item": 1, "Customer": 1 },
+  "variables": ["global Item: Item", "parameter Cust: Customer @Use"]
+}

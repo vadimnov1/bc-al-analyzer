@@ -1,0 +1,11 @@
+{
+  "total": 4,
+  "byCategory": { "implicit": 4 },
+  "byTable": { "Loyalty Card": 2, "?": 2 },
+  "variables": [
+    "implicit Rec: Loyalty Card [temporary]",
+    "implicit xRec: Loyalty Card [temporary]",
+    "implicit Rec: ?",
+    "implicit xRec: ?"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "6f1d0c2e-3b7a-4d8e-9a51-2c4e8b7f0a13",
+  "name": "Qualify With Fixture",
+  "publisher": "BC AL Analyzer",
+  "version": "1.0.0.0",
+  "idRanges": [{ "from": 50100, "to": 50149 }],
+  "runtime": "15.0",
+  "target": "OnPrem",
+  "features": []
+}

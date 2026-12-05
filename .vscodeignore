@@ -1,0 +1,8 @@
+# Ship only the bundle and the user-facing docs.
+**
+!dist/extension.js
+!package.json
+!README.md
+!CHANGELOG.md
+!LICENSE*
+!images/**

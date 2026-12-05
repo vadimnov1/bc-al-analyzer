@@ -1,0 +1,17 @@
+dist/
+out/
+coverage/
+.vscode-test/
+package-lock.json
+
+# Hand-wrapped prose
+*.md
+
+# Managed by hand
+.github/
+
+# AL fixtures are test data
+test/fixtures/
+
+# Local AL project for trying the extension
+TestALApp/

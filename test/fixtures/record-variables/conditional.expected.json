@@ -1,0 +1,14 @@
+{
+  "total": 7,
+  "byCategory": { "global": 1, "local": 3, "parameter": 3 },
+  "byTable": { "Item": 2, "Location": 2, "Customer": 1, "Vendor": 1, "Item Category": 1 },
+  "variables": [
+    "global Global: Location",
+    "parameter Cust: Customer @Post [conditional]",
+    "parameter Vend: Vendor @Post [conditional]",
+    "local Item: Item @Post",
+    "local OldItem: Item @Post [conditional]",
+    "local Other: Item Category @Post [conditional]",
+    "parameter Last: Location @After"
+  ]
+}

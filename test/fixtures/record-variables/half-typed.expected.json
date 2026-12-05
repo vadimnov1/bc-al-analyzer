@@ -1,0 +1,14 @@
+{
+  "total": 7,
+  "byCategory": { "global": 4, "local": 1, "parameter": 2 },
+  "byTable": { "Customer": 2, "?": 1, "Item": 1, "Vendor": 1, "Location": 1, "Sales Header": 1 },
+  "variables": [
+    "global NoTable: ?",
+    "global Customer: Customer",
+    "global NoSemicolon: Item",
+    "global Vendor: Vendor",
+    "parameter Cust: Customer @Unclosed",
+    "local Local1: Location @Unclosed",
+    "parameter Last: Sales Header @Next"
+  ]
+}

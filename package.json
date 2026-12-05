@@ -1,0 +1,169 @@
+{
+  "name": "bc-al-analyzer",
+  "displayName": "BC AL Analyzer",
+  "description": "Business Central AL: count Record variables, and make procedures easier to read, with a build check and one Undo.",
+  "version": "0.2.0",
+  "publisher": "bc-al-tools",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "preview": true,
+  "pricing": "Free",
+  "galleryBanner": {
+    "color": "#14284F",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vadimnov1/bc-al-analyzer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vadimnov1/bc-al-analyzer/issues"
+  },
+  "homepage": "https://github.com/vadimnov1/bc-al-analyzer#readme",
+  "engines": {
+    "node": ">=22.13.0",
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "al",
+    "business central",
+    "dynamics 365",
+    "bc",
+    "al language",
+    "readability",
+    "refactoring",
+    "with statement",
+    "record"
+  ],
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onLanguage:al"
+  ],
+  "extensionDependencies": [
+    "ms-dynamics-smb.al"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "bcAlAnalyzer.countRecordVariables",
+        "title": "Count Record Variables",
+        "category": "BC AL Analyzer"
+      },
+      {
+        "command": "bcAlAnalyzer.improveRoutineReadability",
+        "title": "Improve Readability of Procedure",
+        "category": "BC AL Analyzer"
+      },
+      {
+        "command": "bcAlAnalyzer.improveObjectReadability",
+        "title": "Improve Readability of Object",
+        "category": "BC AL Analyzer"
+      },
+      {
+        "command": "bcAlAnalyzer.improveProjectReadability",
+        "title": "Improve Readability of Project",
+        "category": "BC AL Analyzer"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "bcAlAnalyzer.countRecordVariables",
+          "when": "editorLangId == al"
+        },
+        {
+          "command": "bcAlAnalyzer.improveRoutineReadability",
+          "when": "editorLangId == al && resourceScheme =~ /^(file|untitled)$/"
+        },
+        {
+          "command": "bcAlAnalyzer.improveObjectReadability",
+          "when": "editorLangId == al && resourceScheme =~ /^(file|untitled)$/"
+        },
+        {
+          "command": "bcAlAnalyzer.improveProjectReadability",
+          "when": "editorLangId == al && resourceScheme == file"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "bcAlAnalyzer.improveRoutineReadability",
+          "when": "editorLangId == al && resourceScheme =~ /^(file|untitled)$/",
+          "group": "1_modification@90"
+        },
+        {
+          "command": "bcAlAnalyzer.improveObjectReadability",
+          "when": "editorLangId == al && resourceScheme =~ /^(file|untitled)$/",
+          "group": "1_modification@91"
+        },
+        {
+          "command": "bcAlAnalyzer.improveProjectReadability",
+          "when": "editorLangId == al && resourceScheme == file",
+          "group": "1_modification@92"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "BC AL Analyzer",
+      "properties": {
+        "bcAlAnalyzer.statusBar.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the number of Record variables of the active AL file in the status bar."
+        },
+        "bcAlAnalyzer.readability.preview": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show the changes and ask before Improve Readability applies them."
+        },
+        "bcAlAnalyzer.readability.useContinue": {
+          "type": "boolean",
+          "default": true,
+          "description": "Let Improve Readability use continue in loops. Needs runtime 15.0 or later in app.json."
+        },
+        "bcAlAnalyzer.readability.ifChainToCase": {
+          "type": "boolean",
+          "default": false,
+          "description": "Let Improve Readability turn chains of three or more else if into case."
+        },
+        "bcAlAnalyzer.readability.qualifyWith": {
+          "type": "boolean",
+          "default": true,
+          "description": "Let Improve Readability first run the quick fixes of AL Language that qualify with statements (AL0604 to AL0607)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit && tsc --noEmit -p test/integration",
+    "compile": "npm run check-types && node esbuild.mjs",
+    "watch": "node esbuild.mjs --watch",
+    "watch:types": "tsc --noEmit --watch --preserveWatchOutput",
+    "test": "npm run test:unit",
+    "test:unit": "node esbuild.mjs --unit && node --enable-source-maps --test \"out/unit/**/*.test.js\"",
+    "test:integration": "node esbuild.mjs --integration && vscode-test",
+    "lint": "eslint . && prettier --check . && npm run check-types",
+    "format": "prettier --write .",
+    "package": "vsce package --no-dependencies",
+    "install:local": "node scripts/install-local.mjs",
+    "vscode:prepublish": "npm run check-types && node esbuild.mjs --production"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.20.7",
+    "@types/vscode": "~1.110.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.1.0",
+    "@vscode/vsce": "^4.1.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "prettier": "^3.10.1",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}

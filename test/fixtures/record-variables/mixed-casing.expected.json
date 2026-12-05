@@ -1,0 +1,12 @@
+{
+  "total": 5,
+  "byCategory": { "global": 2, "local": 2, "parameter": 1 },
+  "byTable": { "CUSTOMER": 3, "Item": 2 },
+  "variables": [
+    "global A: CUSTOMER",
+    "global B: Customer [temporary]",
+    "parameter C: customer @Run",
+    "local D: Item @Run [array 3]",
+    "local E: Item @OnRun"
+  ]
+}

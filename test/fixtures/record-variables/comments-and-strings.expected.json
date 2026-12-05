@@ -1,0 +1,11 @@
+{
+  "total": 4,
+  "byCategory": { "global": 2, "local": 1, "parameter": 1 },
+  "byTable": { "Customer": 2, "Item": 1, "Vendor": 1 },
+  "variables": [
+    "global Real: Customer",
+    "global It's // fine: Item",
+    "local Vendor: Vendor @Text",
+    "parameter Cust: Customer @After"
+  ]
+}

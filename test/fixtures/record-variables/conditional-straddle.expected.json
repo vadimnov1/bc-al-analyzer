@@ -1,0 +1,21 @@
+{
+  "total": 14,
+  "byCategory": { "global": 3, "local": 5, "parameter": 4, "return": 2 },
+  "byTable": { "Customer": 4, "Vendor": 4, "Item": 3, "Location": 3 },
+  "variables": [
+    "global G: Location [conditional]",
+    "global Unreachable: Location [conditional]",
+    "global Combined: Location [conditional]",
+    "local C: Customer @LocalsInBranch [conditional]",
+    "local V: Vendor @LocalsInBranch [conditional]",
+    "parameter Cust: Customer @ParametersInBranch [conditional]",
+    "parameter Vend: Vendor @ParametersInBranch [conditional]",
+    "local Item: Item @ParametersInBranch [conditional]",
+    "parameter Cust2: Customer @ListClosedInBranch [conditional]",
+    "parameter Vend2: Vendor @ListClosedInBranch [conditional]",
+    "local Item2: Item @ListClosedInBranch [conditional]",
+    "return Res: Vendor @ReturnInBranch [conditional]",
+    "return Other: Customer @ReturnInBranch [conditional]",
+    "local Item3: Item @ReturnInBranch [conditional]"
+  ]
+}

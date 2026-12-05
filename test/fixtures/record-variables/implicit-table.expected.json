@@ -1,0 +1,12 @@
+{
+  "total": 5,
+  "byCategory": { "local": 1, "implicit": 4 },
+  "byTable": { "Customer": 3, "Loyalty Card": 2 },
+  "variables": [
+    "implicit Rec: Loyalty Card",
+    "implicit xRec: Loyalty Card",
+    "local Customer: Customer @OnValidate",
+    "implicit Rec: Customer",
+    "implicit xRec: Customer"
+  ]
+}

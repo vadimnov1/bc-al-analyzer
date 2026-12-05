@@ -1,0 +1,16 @@
+{
+  "total": 9,
+  "byCategory": { "global": 8, "parameter": 1 },
+  "byTable": { "Customer": 4, "Sales Line": 2, "18": 1, "Cust. Ledger Entry": 1, "Microsoft.Sales.Customer.Customer": 1 },
+  "variables": [
+    "global C1: Customer",
+    "global C2: Customer",
+    "global Arr: Customer [array 10]",
+    "global Grid: Sales Line [temporary] [array 2,3]",
+    "global ById: 18",
+    "global Qualified: Microsoft.Sales.Customer.Customer",
+    "global My Cust: Customer",
+    "global Filtered: Cust. Ledger Entry",
+    "parameter Temp: Sales Line @OnAfterPost [temporary]"
+  ]
+}

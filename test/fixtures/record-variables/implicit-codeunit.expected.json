@@ -1,0 +1,6 @@
+{
+  "total": 1,
+  "byCategory": { "implicit": 1 },
+  "byTable": { "Sales Header": 1 },
+  "variables": ["implicit Rec: Sales Header"]
+}

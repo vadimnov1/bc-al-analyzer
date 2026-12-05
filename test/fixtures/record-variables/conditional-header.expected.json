@@ -1,0 +1,11 @@
+{
+  "total": 4,
+  "byCategory": { "implicit": 3, "parameter": 1 },
+  "byTable": { "Old Only": 2, "Vendor": 1, "Customer": 1 },
+  "variables": [
+    "implicit Rec: Vendor",
+    "parameter Cust: Customer @Use",
+    "implicit Rec: Old Only [conditional]",
+    "implicit xRec: Old Only [conditional]"
+  ]
+}

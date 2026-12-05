@@ -1,0 +1,33 @@
+# Dependencies & build output
+node_modules/
+dist/
+out/
+coverage/
+*.vsix
+*.tsbuildinfo
+
+# VS Code test downloads
+.vscode-test/
+.vscode-test-web/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+
+# AL symbols and compiler cache
+.alpackages/
+.alcache/
+
+# Local AL app for test code and checks; stays out of the repository
+TestALApp/
+
+# Built by AL Language in the integration tests
+test/fixtures/**/*.app
+test/fixtures/**/.vscode/
+test/fixtures/**/.snapshots/

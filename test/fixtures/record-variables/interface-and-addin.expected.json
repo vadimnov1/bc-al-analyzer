@@ -1,0 +1,10 @@
+{
+  "total": 3,
+  "byCategory": { "local": 1, "parameter": 2 },
+  "byTable": { "Item": 2, "Customer": 1 },
+  "variables": [
+    "parameter Item: Item @GetPrice",
+    "parameter Cust: Customer @SetCustomer",
+    "local Item: Item @OnRun"
+  ]
+}
