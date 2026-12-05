@@ -2,7 +2,7 @@
   "name": "bc-al-analyzer",
   "displayName": "BC AL Analyzer",
   "description": "Business Central AL: count Record variables, and make procedures easier to read, with a build check and one Undo.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "publisher": "bc-al-tools",
   "license": "MIT",
   "icon": "images/icon.png",

@@ -62,7 +62,7 @@ Design: [adr/0006](adr/0006-run-al-language-code-actions.md).
 - [x] Publisher `bc-al-tools`, MIT license, icon, Preview flag
 - [x] Public repository
 - [x] `release.yml` publishes the tagged `.vsix` with Trusted Publishing (OIDC, no stored secret)
-- [ ] First Marketplace release
+- [x] First Marketplace release (0.3.0)
 
 ## Later (ideas, unordered)
 
